@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Pulse Grade Exporter</title><link rel="stylesheet" href="popup.css"></head><body>
+<h1>Pulse Grade Exporter</h1>
+<p>Open Course Info, select List view, clear filters and expand all semester groups.</p>
+<button id="extract">Extract grades</button>
+<p id="status" role="status" aria-live="polite">Ready.</p>
+<div id="identity" hidden></div>
+<fieldset id="semesters" hidden><legend>Select semesters</legend>
+<div class="selection-actions"><button type="button" id="select-all" class="secondary">Select all</button><button type="button" id="clear-all" class="secondary">Clear all</button></div>
+<div id="summary"></div><p id="selection-count" aria-live="polite"></p>
+</fieldset>
+<fieldset id="gpa-options" hidden><legend>Include in report?</legend>
+<label><input type="checkbox" id="show-sgpa"> Show SGPA for selected semesters</label>
+<label><input type="checkbox" id="show-cgpa"> Show cumulative CGPA</label>
+<p class="gpa-hint">CGPA includes earlier detected semesters through the latest selected semester, even if hidden. Estimates use published grades only.</p>
+</fieldset>
+<button id="pdf" disabled>Export PDF</button>
+<button id="download" class="secondary" disabled>Download HTML report</button>
+<p class="note">Local only · No credentials accessed · Unofficial report</p>
+<script src="extract.js"></script><script src="report.js"></script><script src="popup.js"></script></body></html>
