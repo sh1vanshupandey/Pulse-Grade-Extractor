@@ -1,0 +1,10 @@
+# Local reports may contain private academic information.
+pulse-grades-*.html
+pulse-grades-*.pdf
+demo-report.html
+Student Portal.html
+*.pem
+*.crx
+*.zip
+node_modules/
+.DS_Store
